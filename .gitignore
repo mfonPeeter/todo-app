@@ -1,0 +1,27 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+
+# Django
+db.sqlite3
+*.log
+
+# Node
+node_modules/
+dist/
+.next/
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Docker data volumes (if you ever use bind mounts)
+data/
